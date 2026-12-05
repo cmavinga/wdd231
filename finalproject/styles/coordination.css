@@ -44,8 +44,6 @@ header img {
     border-radius: 8px;
 }
 
-/* nav Links Layouts */
-
 .nav-links {
     list-style: none;
     display: flex;
@@ -74,10 +72,10 @@ main {
     color: var(--accent2-color);
 }
 
-main h2,
+main h1, h2,
 h3 {
     margin-bottom: 10px;
-    font-size: 1rem;
+    font-size: 1,5rem;
     color: var(--primary-color);
 }
 
@@ -159,6 +157,16 @@ section {
     gap: 1rem;
 }
 
+.statistics-layout {
+    display: block;
+}
+
+.activities-layout {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+}
+
 .image-container {
     width: 100%;
     height: auto;
@@ -194,14 +202,18 @@ section img {
 
 img:hover {
     transform: scale(1.1);
-    /* rotate(2deg) */
     transition: transform 0.3s ease;
 }
 
 section p {
-    font-size: xx-large;
-    padding: 20px;
+    font-size: 1rem;
+    padding: 5px;
 }
+
+.instructors {
+    color: var(--text-color);
+}
+
 
 table {
     width: 100%;
@@ -258,7 +270,29 @@ main.activities-layout {
 .activities-layout figcaption {
     font-size: 0.95rem;
     line-height: 1.4;
-    color: var(--accent2-color);
+    color: var(--text-color);
+}
+
+.students-layout > div,
+#results,
+.instructors {
+    background: var(--accent2-color);
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.1);
+    border-left: 6px solid var(--secondary-color);
+}
+
+.students-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+#results {
+    color: var(--text-color);
+    padding: 1.5rem;
+    font-size: 0.5rem;
 }
 
 footer {

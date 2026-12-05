@@ -145,10 +145,12 @@ if (resultsDiv) {
 `;
 }
 
-const saveButton = document.getElementById("saveButton");
+const instructorForm = document.getElementById("instructorForm");
 const showButton = document.getElementById("showButton");
 
-function saveInstructor() {
+function saveInstructor(event) {
+    event.preventDefault();
+
     const input = document.getElementById("instructorName");
     const name = input.value.trim();
     if (!name) return;
@@ -170,7 +172,7 @@ function showInstructors() {
     });
 }
 
-if (saveButton && showButton) {
-    saveButton.addEventListener("click", saveInstructor);
+if (instructorForm && showButton) {
+    instructorForm.addEventListener("submit", saveInstructor);
     showButton.addEventListener("click", showInstructors);
 }
