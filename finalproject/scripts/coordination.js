@@ -3,6 +3,12 @@ currentYear.textContent = new Date().getFullYear();
 const lastModifiedParagraph = document.getElementById("lastModified");
 lastModifiedParagraph.textContent = "Last Modified: " + document.lastModified;
 
+const hamButton = document.querySelector("#ham-btn");
+const navLinks = document.querySelector(".nav-links");
+
+hamButton.addEventListener("click", () => {
+    navLinks.classList.toggle("show");
+});
 
 const instituteData = [
     { name: "Bandundu District", enrolled: 182, attending: 142, potential: 820, retention: 100.0 },

@@ -32,7 +32,7 @@ header {
 
 header h1 {
     font-weight: bold;
-    font-size: 3rem;
+    font-size: 2rem;
     color: var(--accent1-color);
     padding: 10px;
 }
@@ -54,7 +54,7 @@ header img {
 .nav-links a {
     color: var(--accent1-color);
     text-decoration: none;
-    font-size: 2rem;
+    font-size: 1.5rem;
 
 }
 
@@ -64,6 +64,10 @@ header img {
     transition: 0.3s;
     padding: 5px;
     border-radius: 0.5rem;
+}
+
+#ham-btn::before {
+    content: "☰";
 }
 
 main {
@@ -168,29 +172,35 @@ section {
 }
 
 .image-container {
+    display: flex;
+    justify-content: center;
+    padding: 1rem;
+    background: var(--secondary-color);
+}
+
+.image-container img {
     width: 100%;
     height: auto;
-    background-color: var(--secondary-color);
-    border-radius: 8px;
 }
 
 .text-container {
     /* margin-top: 20px; */
     background-color: var(--secondary-color);
     border-radius: 8px;
+    padding: 1rem;
 }
 
 .text-container h2 {
-    font-size: 2rem;
-    padding: 1rem;
+    font-size: 1.75rem;
+    margin-bottom: 1rem;
     color: var(--primary-color);
 }
 
 .text-container p {
-    font-size: 1rem;
-    text-align: justify;
+    line-height: 1.7;
+    margin-bottom: 1rem;
+    padding: 0 1rem 1rem;
     color: var(--text-color);
-    padding-top: 0;
 }
 
 section img {
