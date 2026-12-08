@@ -1,0 +1,90 @@
+{
+  "institutes": [
+    {
+      "name": "Bandundu District",
+      "enrolled": 182,
+      "attending": 142,
+      "potential": 820,
+      "retention": 100.0
+    },
+    {
+      "name": "Kikwit District",
+      "enrolled": 519,
+      "attending": 377,
+      "potential": 992,
+      "retention": 100.0
+    },
+    {
+      "name": "Mission South Mission",
+      "enrolled": 330,
+      "attending": 183,
+      "potential": 963,
+      "retention": 85.3
+    },
+    {
+      "name": "Kinshasa Stake",
+      "enrolled": 392,
+      "attending": 212,
+      "potential": 2894,
+      "retention": 82.8
+    },
+    {
+      "name": "Limete Stake",
+      "enrolled": 390,
+      "attending": 124,
+      "potential": null,
+      "retention": 83.6
+    },
+    {
+      "name": "Ngaba Stake",
+      "enrolled": 403,
+      "attending": 222,
+      "potential": 963,
+      "retention": 63.9
+    }
+  ],
+  "seminaries": [
+    {
+      "name": "Bandundu District",
+      "enrolled": 144,
+      "attending": 91,
+      "potential": 367,
+      "retention": 53.6
+    },
+    {
+      "name": "Kikwit District",
+      "enrolled": 241,
+      "attending": 180,
+      "potential": 315,
+      "retention": 67.5
+    },
+    {
+      "name": "Mission South Mission",
+      "enrolled": 219,
+      "attending": 126,
+      "potential": 409,
+      "retention": 30.8
+    },
+    {
+      "name": "Kinshasa Stake",
+      "enrolled": 145,
+      "attending": 70,
+      "potential": 478,
+      "retention": 58.5
+    },
+    {
+      "name": "Limete Stake",
+      "enrolled": 68,
+      "attending": 38,
+      "potential": null,
+      "retention": 26.9
+    },
+    {
+      "name": "Ngaba Stake",
+      "enrolled": 144,
+      "attending": 78,
+      "potential": 150,
+      "retention": 27.1
+    }
+  ]
+}

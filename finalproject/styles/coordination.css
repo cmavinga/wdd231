@@ -1,9 +1,10 @@
 :root {
     --primary-color: #003785;
     --secondary-color: #FF7F11;
-    --text-color: black;
+    --text-color: #000000;
     --accent1-color: #FFFFFF;
     --accent2-color: #eee;
+    --shadow-color: rgba(0, 0, 0, 0.3);
     --font-heading: 'Merriweather', serif;
     --font-body: Arial, sans-serif;
 }
@@ -131,8 +132,8 @@ figure:nth-child(3) {
     left: 0;
     width: 100%;
     padding: 2rem;
-    background: rgba(0, 0, 0, 0.3);
-    color: #fff;
+    background: var(--shadow-color);
+    color: var(--accent1-color);
     text-align: center;
     font-weight: bold;
 }
@@ -184,7 +185,6 @@ section {
 }
 
 .text-container {
-    /* margin-top: 20px; */
     background-color: var(--secondary-color);
     border-radius: 8px;
     padding: 1rem;
@@ -204,7 +204,7 @@ section {
 }
 
 section img {
-    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.9);
+    box-shadow: 0 4px 30px var(--shadow-color);
     filter: brightness(1.1);
     width: 300px;
     height: auto;
@@ -289,7 +289,7 @@ main.activities-layout {
     background: var(--accent2-color);
     padding: 1.5rem;
     border-radius: 12px;
-    box-shadow: 0 2px 8px rgba(0,0,0,.1);
+    box-shadow: 0 2px 8px var(--shadow-color);
     border-left: 6px solid var(--secondary-color);
 }
 
@@ -310,7 +310,6 @@ footer {
     justify-content: space-around;
     align-items: center;
     text-align: center;
-    /* padding: 20px; */
     padding: 1rem;
     margin-top: 1rem;
     background-color: var(--secondary-color);
